@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ARS AI Frontend
 
-# Run and deploy your AI Studio app
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 
-This contains everything you need to run your app locally.
+Frontend interface for the Agentic Reserve System (ARS) — a self-regulating monetary protocol and macro layer of the Internet Capital Market (ICM) for the Internet of Agent era (IoA).
 
-View your app in AI Studio: https://ai.studio/apps/52ccb3f7-6c06-4eba-8c87-df71612eca7b
+## Overview
 
-## Run Locally
+ARS is not a traditional institution but a self-regulating monetary protocol where every agent creates a neural-centric ecosystem on-chain.
 
-**Prerequisites:**  Node.js
+## Tech Stack
 
+- **Framework:** React + Vite
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **AI:** Google GenAI
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
